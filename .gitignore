@@ -1,0 +1,21 @@
+# Maven build output
+target/
+
+# Local Maven & dependency cache
+.tools/
+
+# Local external database credentials (never commit secrets)
+config/application.properties
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/

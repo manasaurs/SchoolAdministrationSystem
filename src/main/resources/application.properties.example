@@ -1,0 +1,16 @@
+# School Administration Management System Configuration
+# Copy this file to application.properties (or set SAMS_CONFIG_PATH) and provide your MySQL credentials.
+# Environment variables SAMS_DB_URL, SAMS_DB_USER, and SAMS_DB_PASSWORD override these values.
+
+db.url=jdbc:mysql://127.0.0.1:3306/school_management_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.username=root
+db.password=CHANGE_ME
+db.pool.maxConnections=10
+db.connection.timeoutSeconds=10
+
+app.name=School Administration Management System
+app.shortName=SAMS
+app.schoolName=Greenwood International Academy
+app.schoolAddress=120 Academic Avenue, Knowledge Park
+app.schoolPhone=+1-555-0199
+app.libraryFinePerDay=5.00
